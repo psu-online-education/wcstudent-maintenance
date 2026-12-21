@@ -1,0 +1,33 @@
+---
+layout: compress
+---
+<!DOCTYPE html>
+<html lang="en">
+  {% include head.html %}
+  <body>
+    {% include @psu-online-education/sprite/dist/sprites.svg %}
+    {% include header.html %}
+    {% include page_title.html %}
+    <main id="main-content">
+      <div class="bg bg--light-grey bg--shield-topleft-bottomright" data-light="">
+        <div class="bg__sprites">
+          <div class="bg__sprite bg__sprite--community-shield bg__sprite--1">
+            <svg class="sprite sprite--community-shield" aria-hidden="true" viewBox="0 0 1033.5 1143.1">
+              <use xlink:href="#community-shield"></use>
+            </svg>
+          </div>
+          <div class="bg__sprite bg__sprite--community-shield bg__sprite--2">
+            <svg class="sprite sprite--community-shield" aria-hidden="true" viewBox="0 0 1033.5 1143.1">
+              <use xlink:href="#community-shield"></use>
+            </svg>
+          </div>
+        </div>
+        <div class="bg__content">
+          {{ content }}
+        </div>
+      </div>
+    </main>
+    {% include footer.html %}
+    {% include before_body_end.html %}
+  </body>
+</html>
