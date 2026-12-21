@@ -1,0 +1,14 @@
+# Site settings
+# These are used to personalize your new site. If you look in the HTML files,
+# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
+# You can create any custom variable you would like, and they will be accessible
+# in the templates via {{ site.myvariable }}.
+
+domain: psu-online-education.github.io
+baseurl: "/wcstudent-maintenance"
+url: "https://psu-online-education.github.io/wcstudent-maintenance"
+title: Site Under Maintenance
+email: mkt-developers@outreach.psu.edu
+remote_theme: psu-online-education/docs-theme@1.x
+plugins:
+  - jekyll-remote-theme
